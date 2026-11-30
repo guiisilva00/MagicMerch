@@ -43,3 +43,9 @@ Loja virtual de produtos relacionados a artistas e à cultura pop, desenvolvida 
 ## Observações
 
 O pagamento e a recuperação de senha são simulações locais; o projeto não se conecta a gateways de pagamento nem envia e-mails. Os dados de exemplo são fictícios. A configuração padrão é voltada ao ambiente local do XAMPP e deve ser ajustada antes de qualquer hospedagem pública.
+
+## GitHub Pages (vitrine estática)
+
+O GitHub Pages publica uma versão apenas visual do projeto, sem PHP, banco de dados, login ou compra. A aplicação original continua disponível localmente conforme as instruções acima.
+
+Para publicar, envie o repositório à branch `main` e, em **Settings → Pages**, selecione **GitHub Actions** como origem. O workflow `.github/workflows/pages.yml` publica as páginas de `docs/` e os recursos visuais de `assets/` a cada atualização da branch.

@@ -2190,6 +2190,99 @@ textarea {
 }
 
 @media (max-width: 700px) {
+  .container {
+    padding-inline: var(--s-4);
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .cabecalho__inner {
+    gap: var(--s-2);
+  }
+
+  .aviso {
+    letter-spacing: 0.06em;
+  }
+
+  .hero__grid,
+  .objetivos__grade,
+  .porque__grade,
+  .sobre__colunas,
+  .sobre__colunas--imagem-esquerda,
+  .detalhe,
+  .colecao-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero__grid {
+    min-height: 0;
+  }
+
+  .hero__texto {
+    padding: var(--s-7) var(--s-4);
+  }
+
+  .hero__campo {
+    min-height: 55vw;
+  }
+
+  .objetivos__grade,
+  .porque__grade {
+    grid-template-areas: none;
+  }
+
+  .objetivos__cabecalho,
+  .objetivos__imagem,
+  .objetivos__introducao,
+  .objetivos__lista,
+  .porque__cabecalho,
+  .porque__imagem,
+  .porque__introducao,
+  .porque__lista {
+    grid-area: auto;
+  }
+
+  .objetivos__lista,
+  .rodape__grid,
+  .barra-filtros__linha {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sobre__texto h1 {
+    font-size: var(--step-5);
+  }
+
+  .sobre__texto h2 {
+    font-size: var(--step-3);
+  }
+
+  .sobre__imagem--larga {
+    aspect-ratio: 4 / 3;
+  }
+
+  .sobre__destaque-titulo {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .colecao-filtros {
+    grid-row: auto;
+  }
+
+  .colecao-toolbar__total {
+    width: 100%;
+  }
+
+  .rodape__grid {
+    gap: var(--s-5);
+  }
+
   .suporte-hero {
     padding-block: var(--s-7);
   }
@@ -2222,6 +2315,33 @@ textarea {
     grid-template-columns: 1fr;
     gap: var(--s-6);
     padding-block: var(--s-7);
+  }
+}
+
+@media (min-width: 701px) and (max-width: 960px) {
+  .container {
+    padding-inline: var(--s-5);
+  }
+
+  .cabecalho__inner {
+    gap: var(--s-2);
+  }
+
+  .nav__link {
+    padding-inline: var(--s-2);
+    font-size: 0.75rem;
+  }
+
+  .sobre__texto h1 {
+    font-size: var(--step-5);
+  }
+
+  .sobre__texto h2 {
+    font-size: var(--step-3);
+  }
+
+  .colecao-layout {
+    grid-template-columns: 210px minmax(0, 1fr);
   }
 }
 
